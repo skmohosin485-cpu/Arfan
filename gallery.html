@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARFAN - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <h1 class="neon-text animate-view header-anim">GALLERY</h1>
+
+    <div class="gallery-container">
+        <img src="photo1.jpg" alt="Moment 1" onclick="openModal(this.src)">
+        <img src="photo2.jpg" alt="Moment 2" onclick="openModal(this.src)">
+        <img src="photo3.jpg" alt="Moment 3" onclick="openModal(this.src)">
+        <img src="photo4.jpg" alt="Moment 4" onclick="openModal(this.src)">
+        <img src="photo5.jpg" alt="Moment 5" onclick="openModal(this.src)">
+<img src="photo6.jpg" alt="Moment 6" onclick="openModal(this.src)">
+<img src="photo7.jpg" alt="Moment 7" onclick="openModal(this.src)">
+<img src="photo8.jpg" alt="Moment 8" onclick="openModal(this.src)">
+    </div>
+
+    <a href="index.html" class="action-btn" style="margin-top: 30px;">Back to Home</a>
+
+    <div id="myModal" class="modal" onclick="closeModal()">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="fullImg">
+    </div>
+
+    <script>
+        function openModal(src) {
+            document.getElementById("myModal").style.display = "flex";
+            document.getElementById("fullImg").src = src;
+        }
+
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>

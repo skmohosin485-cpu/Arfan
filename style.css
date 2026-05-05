@@ -1,0 +1,198 @@
+/* Background Setup */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url('background.jpg');
+    /* Change this to your image filename */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+
+/* Darker layer over background for readability */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: -1;
+}
+
+/* Neon Text Effect for ARFAN */
+.neon-text {
+    font-size: 5rem;
+    margin-top: 50px;
+    letter-spacing: 5px;
+    color: #fff;
+    text-shadow:
+        0 0 7px #fff,
+        0 0 10px #fff,
+        0 0 21px #fff,
+        0 0 42px #0fa,
+        0 0 82px #0fa;
+}
+
+/* Glassmorphism Boxes */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.glass-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    margin: 20px 0;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+.glass-box h2 {
+    margin-top: 0;
+    color: #0fa;
+}
+
+/* Button Styling */
+.action-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    color: #0fa;
+    text-decoration: none;
+    border: 2px solid #0fa;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+    background: transparent;
+}
+
+.action-btn:hover {
+    background: #0fa;
+    color: #000;
+    box-shadow: 0 0 20px #0fa;
+}
+
+/* Gallery Layout */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 800px;
+    width: 90%;
+    margin-top: 20px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid rgba(15, 255, 170, 0.3);
+    transition: 0.4s;
+}
+
+.gallery-container img:hover {
+    transform: translateY(-5px);
+    border-color: #0fa;
+}
+/* style.css ফাইলে এই অংশটুকু খুঁজুন */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    
+    /* এখানে 'bg.jpg' এর জায়গায় আপনার ফটোর নাম দিন */
+    background-image: url('bg.jpg'); 
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+}
+/* অ্যানিমেশন তৈরি করা হচ্ছে */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* অ্যানিমেশনটি অ্যাপ্লাই করা হচ্ছে */
+.animate-view {
+    opacity: 0; /* শুরুতে ইনভিজিবল থাকবে */
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+/* আলাদা আলাদা সময় সেট করা (যাতে একটার পর একটা আসে) */
+.header-anim {
+    animation-delay: 0.2s;
+}
+
+.box-anim-1 {
+    animation-delay: 0.5s;
+}
+
+.box-anim-2 {
+    animation-delay: 0.8s;
+}
+/* ফুল স্ক্রিন মোডাল স্টাইল */
+.modal {
+    display: none; /* শুরুতে বন্ধ থাকবে */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); /* ব্যাকগ্রাউন্ড কালো */
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #0fa;
+    animation: zoom 0.3s ease;
+}
+
+@keyframes zoom {
+    from {transform: scale(0.7); opacity: 0;}
+    to {transform: scale(1); opacity: 1;}
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.gallery-container img {
+    cursor: pointer; /* মাউস নিলে হাতের চিহ্ন দেখাবে */
+    transition: 0.3s;
+}
